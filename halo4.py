@@ -1,0 +1,1 @@
+nama = input("siapa namamu")
